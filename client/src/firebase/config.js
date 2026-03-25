@@ -6,12 +6,12 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyB6UGr2X_Rkd8Wp8B9cZZswZpvM_1i7P38",
+  authDomain: "digital-gav-766cf.firebaseapp.com",
+  projectId: "digital-gav-766cf", // inferred from authDomain
+  storageBucket: "digital-gav-766cf.appspot.com", // inferred
+  messagingSenderId: "YOUR_SENDER_ID", // Non-critical for just Auth/Firestore
+  appId: "YOUR_APP_ID", // Non-critical for just Auth/Firestore
 };
 
 const app = initializeApp(firebaseConfig);
